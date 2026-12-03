@@ -4,7 +4,7 @@
   </a>
 </div>
 
-I am a Computer Science student at **Caldwell University**, interested in software development, backend architectures, and **AI Engineering**. I wanna bridge the gap between traditional software engineering and intelligent systems—combining robust API frameworks with deterministic logic, machine learning models, and large language models (LLMs).
+I am a Computer Science student at **William Paterson University of New Jersey**, interested in software development, backend architectures, and **AI Engineering**. I wanna bridge the gap between traditional software engineering and intelligent systems—combining robust API frameworks with deterministic logic, machine learning models, and large language models (LLMs).
 
 Currently seeking **Software Engineering** and **AI/ML Engineering** internship opportunities.
 
